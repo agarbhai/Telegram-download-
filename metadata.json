@@ -1,0 +1,8 @@
+{
+  "name": "TG Downloader Pro",
+  "description": "Cross-platform Web PWA and native Android download manager with direct HTTPS streaming, HTTP range resume, and Telegram Bot webhook integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

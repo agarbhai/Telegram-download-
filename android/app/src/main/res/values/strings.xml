@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TG Downloader Pro</string>
+    <string name="link_placeholder">Paste your Telegram file link here...</string>
+</resources>

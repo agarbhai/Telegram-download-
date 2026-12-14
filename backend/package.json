@@ -1,0 +1,19 @@
+{
+  "name": "tg-downloader-pro-backend",
+  "version": "1.0.0",
+  "description": "Production Node.js + Express streaming backend for TG Downloader Pro (Direct HTTPS + Telegram Bot Webhook API).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  }
+}
